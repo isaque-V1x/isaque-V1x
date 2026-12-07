@@ -24,7 +24,7 @@ Gosto de entender como os sistemas funcionam por dentro: modelagem de dados, reg
 |---|---|---|
 | [sistema-os](https://github.com/isaque-V1x/sistema-os) | Sistema de ordens de serviço com cadastro de clientes e equipamentos, usando o padrão DAO para acesso ao banco | Java, MySQL, JDBC |
 | [Sistema-de-Biblioteca](https://github.com/isaque-V1x/Sistema-de-Biblioteca) | Gerenciamento de livros, revistas e DVDs com controle de empréstimos | Java, Orientação a Objetos, Interfaces |
-| [Heran-a_Polimorfismo](https://github.com/isaque-V1x/Heran-a_Polimorfismo) | Sistemas de biblioteca, notificações e escola aplicando herança e polimorfismo | Java, Orientação a Objetos |
+| [Heranca_Polimorfismo](https://github.com/isaque-V1x/Heran-a_Polimorfismo) | Sistemas de biblioteca, notificações e escola aplicando herança e polimorfismo | Java, Orientação a Objetos |
 | [Sistema-de-Cadastro-de-Aluno](https://github.com/isaque-V1x/Sistema-de-Cadastro-de-Aluno) | Cadastro de alunos via console (projeto da faculdade) | Java |
 
 ## 📊 Estatísticas
