@@ -30,8 +30,7 @@ Gosto de entender como os sistemas funcionam por dentro: modelagem de dados, reg
 ## 📊 Estatísticas
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=isaque-V1x&show_icons=true&theme=default&locale=pt-br" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isaque-V1x&layout=compact&locale=pt-br" />
+  <img height="160" src="https://streak-stats.demolab.com?user=isaque-V1x&locale=pt_BR" />
 </p>
 
 ## 📫 Contato
